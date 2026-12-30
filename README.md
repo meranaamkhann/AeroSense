@@ -108,7 +108,7 @@ The full, executed workflow is in `notebooks/analysis.ipynb`.
 
 | Model              | MAE   | R²    |
 |--------------------|-------|-------|
-| Random Forest      | 14.84 | 0.944 |
+| Random Forest      | 14.60 | 0.87  |
 | Linear Regression  | 18.62 | 0.918 |
 
 ## Visualizations
